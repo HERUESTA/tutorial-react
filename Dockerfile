@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:24-alpine
 
 # Chromatic はコミット履歴からベースラインを決めるため git が必要 (alpine には入っていない)
 RUN apk add --no-cache git \
